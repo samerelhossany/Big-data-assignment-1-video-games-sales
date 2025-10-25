@@ -1,0 +1,4 @@
+Top 3 Genres by Total Global Sales:
+  1. Action: 1751.18 million
+  2. Sports: 1330.93 million
+  3. Shooter: 1037.37 million

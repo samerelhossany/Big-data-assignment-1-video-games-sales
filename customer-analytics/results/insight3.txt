@@ -1,0 +1,4 @@
+Regional Market Differences:
+  - The top genre in North America is: Action
+  - The top genre in Japan is: Role-Playing
+  - The top genre in Europe is: Action

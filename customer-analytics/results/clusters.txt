@@ -1,0 +1,23 @@
+K-Means Clustering Results
+==========================
+
+Number of clusters: 7
+Total samples clustered: 16598
+
+Validation Methods Results:
+  - Elbow Method: k = 10
+  - Silhouette Score: k = 2
+  - Calinski-Harabasz: k = 2
+  - Davies-Bouldin: k = 7
+  - Gap Statistic: k = 10
+
+Consensus k value: 7
+
+Cluster Distribution:
+  Cluster 0: 14751 samples
+  Cluster 1: 27 samples
+  Cluster 2: 1419 samples
+  Cluster 3: 233 samples
+  Cluster 4: 1 samples
+  Cluster 5: 165 samples
+  Cluster 6: 2 samples
