@@ -1,4 +1,0 @@
-Product Catalog Distribution by Sales Category:
-  - High (2M-5M):     3.86%
-  - Medium (0.5M-2M): 18.68%
-  - Low (<=0.5M):     76.22%
